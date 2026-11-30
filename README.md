@@ -1,169 +1,169 @@
-# NileCart Egypt — حزمة مشروع الحوكمة والمخاطر والامتثال (GRC)
+# NileCart Egypt — Governance, Risk and Compliance (GRC) Project
 
-> **الحالة:** مشروع أكاديمي افتراضي. الشركة والأشخاص والسجلات والأنظمة والسيناريوهات والأرقام الواردة في الحزمة أمثلة افتراضية وليست بيانات جهة حقيقية.
+> **Status:** Fictional academic case study. The organization, people, records, systems, scenarios, and figures in this package are illustrative and do not represent a real organization.
 
-تجمع هذه الحزمة التقرير النهائي الموحّد للأقسام 1–9، ومصادر العمل الأساسية للأعضاء، والـBonuses المنفذة **Bonus 1 وBonus 3 وBonus 4**. لا يتضمن التسليم العرض التقديمي أو Bonus 2، وفق النطاق المطلوب.
+This package contains the integrated final report for Sections 1–9, the team members’ source materials, and the completed **Bonus 1, Bonus 3, and Bonus 4** deliverables. The presentation and Bonus 2 are intentionally excluded from this submission.
 
-## عن المشروع
+## Project overview
 
-يستخدم المشروع NileCart Egypt، وهي شركة تجارة إلكترونية افتراضية، لتوضيح سير عمل مترابط في الأمن السيبراني والحوكمة والمخاطر والامتثال: سياق العمل وتدفق البيانات، الأصول والمخاطر والتقديرات المالية، اختيار الضوابط، السياسات والحوكمة، التحكم في الوصول، استمرارية الأعمال والتعافي من الكوارث، والتوعية الأمنية باللغة العربية.
+NileCart Egypt is a fictional e-commerce retailer used to demonstrate an end-to-end cybersecurity GRC workflow: business context and data flows; assets, risks, and illustrative financial estimates; control selection; policies and governance; access control; business continuity and disaster recovery; and security-awareness training.
 
-التقرير الرئيسي هو `Final_Report.docx`، وتتوفر نسخة Markdown قابلة للبحث والمراجعة في `Final_Report.md`. حزمة الأعضاء داخل `Core_Project/` تحتفظ بالمصادر الأصلية وملفات التسليم. أما التطبيقات والاختبارات والوثائق الإضافية المنفذة فتوجد داخل `Bonus_Features/`.
+The final report is available as `Final_Report.docx`, with a searchable Markdown version at `Final_Report.md`. Original member materials are retained under `Core_Project/`. Completed bonus deliverables, source code, test artifacts, and supporting evidence are grouped under `Bonus_Features/`.
 
-## تقسيمة الأعضاء
+## Team responsibilities
 
-| العضو | المسؤولية | المواد الموجودة هنا |
+| Member | Responsibility | Included materials |
 |---|---|---|
-| **Member 1 — أساس العمل ومخاطر الأعمال** | الأقسام 2–4: وصف النشاط وتدفقات البيانات، جرد الأصول، سجل المخاطر والتقييمات، التقديرات المالية، وقرار المعالجة. | ملف المخاطر `NileCart_Risk_Workbook.xlsx`، تقرير الأقسام 2–4، وحزمة التسليم وملخص التسليم للعضو التالي. |
-| **Member 2 — السياسات والحوكمة** | الأقسام 5–6: السياسات والإجراءات، RACI، مؤشرات الأداء KPIs، وربط الحوكمة/الامتثال. | مصدر التقرير الأصلي للأقسام 2–6، ومذكرة المصدر، وملف التسليم بين Member 1 وMember 2. |
-| **Member 3 — حوكمة التحكم في الوصول** | القسم 7 وBonus 1: مصفوفة الأدوار والموارد، قواعد الوصول، محرك قرارات Allow/Deny، الاختبارات وسجل التدقيق. | مصادر القسم 7، ووثائق Bonus 1، ومحرك Python وملفاته ونتائج الاختبار. |
-| **Member 4 — المرونة والتوعية** | القسمان 8–9 وBonus 3 وBonus 4: تحليل أثر الأعمال BIA، خطتا BCP/DR، تمرين استعادة ببيانات اصطناعية، وتطبيق توعية عربي. | خطة الاستمرارية والتعافي، ملفات ونتائج الاختبار الاصطناعي، التطبيق ونتائج فحص منطقه ولقطات واجهته. |
+| **Member 1 — Business and risk foundation** | Sections 2–4: business description and data flows, asset inventory, risk register and assessment, financial estimates, and treatment decision. | `NileCart_Risk_Workbook.xlsx`, the Sections 2–4 report, the source package, and the handover summary. |
+| **Member 2 — Policies and governance** | Sections 5–6: policies and procedures, RACI, KPIs, and governance/compliance mapping. | Original Sections 2–6 report source, source note, and Member 1-to-Member 2 handover file. |
+| **Member 3 — Access governance** | Section 7 and Bonus 1: role/resource matrix, access rules, executable Allow/Deny engine, tests, and audit log. | Section 7 source documents, Bonus 1 reports, Python engine, and test artifacts. |
+| **Member 4 — Resilience and awareness** | Sections 8–9, Bonus 3, and Bonus 4: BIA, BCP/DR plans, a synthetic-data restore exercise, and an Arabic awareness mini-app. | Continuity and recovery plans, synthetic test files/results, the mini-app, and interface preview images. |
 
-## محتويات الملفات بالتفصيل
+## File-by-file guide
 
-كل مسار أدناه نسبي إلى جذر هذا المستودع `NileCart_Final_Submission/`.
+All paths below are relative to the repository root, `NileCart_Final_Submission/`.
 
-### ملفات الجذر والتقرير النهائي
+### Root files and final report
 
-| الملف | الوصف |
+| File | Description |
 |---|---|
-| `README.md` | هذا الدليل: نطاق المشروع، تقسيمة الأعضاء، وصف الملفات، أوامر الاختبار، والقيود والمتابعات. |
-| `README_Submission_AR.md` | ملخص عربي مختصر لحزمة التسليم النهائية. |
-| `Final_Report.docx` | التقرير النهائي المنسق بصيغة Word، ويغطي الأقسام 1–9. |
-| `Final_Report.md` | نسخة Markdown للتقرير النهائي، مناسبة للبحث والمراجعة النصية وتتضمن المتابعات. |
-| `Open_Follow_Up_Register.md` | سجل مستقل لمتابعات التحقق والاعتماد التي ما زالت مفتوحة؛ لا يفترض إغلاقها. |
-| `FILE_TREE.txt` | قائمة نصية بمسارات ملفات حزمة التسليم. |
+| `README.md` | This guide to the project, team responsibilities, files, test commands, evidence limits, and open follow-ups. |
+| `README_Submission_Summary.md` | Short English summary of the final submission package. |
+| `Final_Report.docx` | Formatted Word version of the integrated final report covering Sections 1–9. |
+| `Final_Report.md` | Searchable Markdown version of the final report, including the documented follow-ups. |
+| `Open_Follow_Up_Register.md` | Separate register of validation and approval items that remain open; it does not imply that they have been closed. |
+| `FILE_TREE.txt` | Text listing of the package file paths. |
 
 ### `Core_Project/Member1_Business_Risk/` — Member 1
 
-| الملف | الوصف |
+| File | Description |
 |---|---|
-| `Handover_Summary_Member1_to_Member2.docx` | ملخص التسليم من Member 1 إلى Member 2. |
-| `Member1_Package.zip` | أرشيف حزمة Member 1 الأصلية. |
-| `NileCart_Risk_Workbook.xlsx` | مصنف Excel الخاص بالأصول والمخاطر والمصفوفة والتقديرات المالية. |
-| `Report_Sections_2-4_Member1.docx` | مصدر تقرير Member 1 للأقسام 2–4. |
+| `Handover_Summary_Member1_to_Member2.docx` | Handover summary from Member 1 to Member 2. |
+| `Member1_Package.zip` | Archive of Member 1’s original package. |
+| `NileCart_Risk_Workbook.xlsx` | Excel workbook for assets, risks, the risk matrix, and illustrative financial estimates. |
+| `Report_Sections_2-4_Member1.docx` | Member 1’s source report for Sections 2–4. |
 
 ### `Core_Project/Member2_Policies_Governance/` — Member 2
 
-| الملف | الوصف |
+| File | Description |
 |---|---|
-| `Handover_Summary_Member1_to_Member2.docx` | نسخة ملخص التسليم المرتبطة بانتقال العمل إلى Member 2. |
-| `Original_Report_Sections_2-6.docx` | مصدر التقرير الأصلي الذي يجمع الأقسام 2–6، بما فيها مادة السياسات والحوكمة. |
-| `SOURCE_NOTE.md` | ملاحظة توثيقية عن مصدر ملفات هذا الجزء وسياقها. |
+| `Handover_Summary_Member1_to_Member2.docx` | Handover summary associated with transferring work to Member 2. |
+| `Original_Report_Sections_2-6.docx` | Original report source covering Sections 2–6, including policy and governance material. |
+| `SOURCE_NOTE.md` | Source and context note for this workstream’s files. |
 
-### `Core_Project/Member3_Section7_Source/` — مصدر القسم 7
+### `Core_Project/Member3_Section7_Source/` — Section 7 source
 
-| الملف | الوصف |
+| File | Description |
 |---|---|
-| `Section7_Part1_Matrix_and_Rules.docx` | مصدر القسم 7، الجزء الأول: مصفوفة التحكم في الوصول وقواعدها. |
-| `Section7_Part2_Design_Tests_and_Results.docx` | مصدر القسم 7، الجزء الثاني: تصميم الاختبار ونتائجه. |
+| `Section7_Part1_Matrix_and_Rules.docx` | Section 7 source, Part 1: access-control matrix and rules. |
+| `Section7_Part2_Design_Tests_and_Results.docx` | Section 7 source, Part 2: test design and results. |
 
 ### `Bonus_Features/Bonus1_Access_Control_Engine/` — Bonus 1
 
-| الملف | الوصف |
+| File | Description |
 |---|---|
-| `Report_Bonus1_Access_Control_Engine.docx` | تقرير توثيق محرك التحكم في الوصول. |
-| `Matrix_and_Rules.docx` | مصفوفة الصلاحيات والقواعد المصاحبة لها. |
-| `Design_Tests_and_Results.docx` | تصميم اختبارات المحرك والنتائج المسجلة. |
-| `secpolicy(nile cart).drawio` | مخطط Draw.io متعلق بسياسة/تصميم التحكم في الوصول. |
-| `simpleeee.drawio` | مخطط Draw.io مبسط ضمن مواد التصميم. |
-| `nilecart_access_engine/README.md` | شرح تشغيل محرك الوصول، ترتيب قراراته، الحالات والافتراضات والقيود. |
-| `nilecart_access_engine/run_tests.py` | نقطة تشغيل الاختبارات الموثقة والاختبارات الآلية وحفظ المخرجات. |
-| `nilecart_access_engine/data/policy.json` | مصفوفة الصلاحيات والقيود وقواعد القرار L1–L3. |
-| `nilecart_access_engine/data/users.json` | حسابات مستخدمين افتراضية للاختبار، وليست حسابات حقيقية. |
-| `nilecart_access_engine/engine/__init__.py` | ملف تهيئة حزمة Python الخاصة بالمحرك. |
-| `nilecart_access_engine/engine/access_engine.py` | منطق محرك القرار Allow/Deny وتطبيق السياسة على الطلبات. |
-| `nilecart_access_engine/tests/__init__.py` | ملف تهيئة حزمة الاختبارات. |
-| `nilecart_access_engine/tests/cases.py` | حالات الاختبار الموثقة T1–T8 ومدخلاتها المتوقعة. |
-| `nilecart_access_engine/tests/test_access.py` | اختبارات Python الآلية للمحرك. |
-| `nilecart_access_engine/logs/audit_log.jsonl` | سجل قرارات تجريبي بصيغة JSONL؛ يوضح شكل سجل التدقيق ولا يمثل نشاطًا حقيقيًا. |
-| `nilecart_access_engine/results/test_results.txt` | مخرجات الاختبارات المحفوظة وقت إعداد الحزمة. |
+| `Report_Bonus1_Access_Control_Engine.docx` | Report documenting the access-control engine. |
+| `Matrix_and_Rules.docx` | Access-permission matrix and accompanying rules. |
+| `Design_Tests_and_Results.docx` | Test design and recorded results for the engine. |
+| `secpolicy(nile cart).drawio` | Draw.io diagram related to the access-control policy/design. |
+| `simpleeee.drawio` | Simplified Draw.io design diagram. |
+| `nilecart_access_engine/README.md` | Engine setup and run instructions, decision sequence, assumptions, and limitations. |
+| `nilecart_access_engine/run_tests.py` | Entry point for documented and automated tests; saves test outputs. |
+| `nilecart_access_engine/data/policy.json` | Permission matrix, constraints, and decision rules L1–L3. |
+| `nilecart_access_engine/data/users.json` | Fictional sample user records for testing; these are not real accounts. |
+| `nilecart_access_engine/engine/__init__.py` | Python package initializer for the engine. |
+| `nilecart_access_engine/engine/access_engine.py` | Allow/Deny decision logic and policy enforcement for access requests. |
+| `nilecart_access_engine/tests/__init__.py` | Python package initializer for the test suite. |
+| `nilecart_access_engine/tests/cases.py` | Inputs and expected outcomes for documented test cases T1–T8. |
+| `nilecart_access_engine/tests/test_access.py` | Automated Python tests for the access engine. |
+| `nilecart_access_engine/logs/audit_log.jsonl` | Example JSONL decision log showing the audit-record format; it is not real activity. |
+| `nilecart_access_engine/results/test_results.txt` | Test output saved when the package was prepared. |
 
 ### `Bonus_Features/Bonus3_BCP_DR/` — Bonus 3
 
-| الملف | الوصف |
+| File | Description |
 |---|---|
-| `01_BIA_RTO_RPO.md` | تحليل أثر الأعمال وأهداف RTO/RPO المقترحة وسياقها. الأهداف المقترحة تحتاج اعتماد ملاك الأعمال. |
-| `02_BCP_DR_Plan.md` | خطة استمرارية الأعمال والتعافي من الكوارث للحالة الافتراضية. |
-| `Bonus3_BCP_DR_and_Bonus4_Awareness_Report_Sections_8-9.md` | مصدر التقرير/المادة المجمعة للقسمين 8–9، بما يشمل الاستمرارية والتوعية. |
-| `restore_test/README.md` | تعليمات تمرين الاستعادة المحلي، معايير القبول وحدود ما يثبته الاختبار. |
-| `restore_test/run_restore_test.js` | سكربت Node.js لنسخ ملفات الاختبار واستعادتها ومقارنة SHA-256 وتسجيل النتائج. |
-| `restore_test/sample_data/inventory.csv` | بيانات مخزون اصطناعية تُستخدم كمصدر للتمرين. |
-| `restore_test/sample_data/orders.csv` | بيانات طلبات اصطناعية تُستخدم كمصدر للتمرين. |
-| `restore_test/sample_data/payment_summary.csv` | ملخص مدفوعات اصطناعي يُستخدم كمصدر للتمرين. |
-| `restore_test/backup/SNAPSHOT_METADATA.txt` | بيانات وصفية لنسخة الاختبار، تشمل توقيت/وصف اللقطة السيناريوهية. |
-| `restore_test/backup/inventory.csv` | نسخة مجلد backup من ملف المخزون الاصطناعي. |
-| `restore_test/backup/orders.csv` | نسخة مجلد backup من ملف الطلبات الاصطناعي. |
-| `restore_test/backup/payment_summary.csv` | نسخة مجلد backup من ملخص المدفوعات الاصطناعي. |
-| `restore_test/restored/SNAPSHOT_METADATA.txt` | بيانات وصفية للنسخة المستعادة ضمن التمرين. |
-| `restore_test/restored/inventory.csv` | ملف المخزون بعد الاستعادة التجريبية. |
-| `restore_test/restored/orders.csv` | ملف الطلبات بعد الاستعادة التجريبية. |
-| `restore_test/restored/payment_summary.csv` | ملخص المدفوعات بعد الاستعادة التجريبية. |
-| `restore_test/results/restore_results.csv` | نتائج المقارنة المسجلة للنسخ والاستعادة واختبار التلاعب. |
-| `restore_test/results/restore_run.log` | سجل نصي لتشغيل تمرين الاستعادة ونتائجه. |
-| `restore_test/tamper_test/orders_tamper_test.csv` | نسخة اختبار منفصلة عُدلت لاختبار اكتشاف اختلاف البصمة؛ ليست بيانات تشغيلية. |
+| `01_BIA_RTO_RPO.md` | Business impact analysis and proposed RTO/RPO objectives. The proposed objectives still require business-owner approval. |
+| `02_BCP_DR_Plan.md` | Business continuity and disaster recovery plan for the fictional case. |
+| `Bonus3_BCP_DR_and_Bonus4_Awareness_Report_Sections_8-9.md` | Combined source material for Sections 8–9, covering continuity/recovery and awareness. |
+| `restore_test/README.md` | Instructions, acceptance criteria, and evidence limitations for the local restore exercise. |
+| `restore_test/run_restore_test.js` | Node.js script that copies test files, restores them, compares SHA-256 hashes, and records results. |
+| `restore_test/sample_data/inventory.csv` | Synthetic inventory data used as the source for the exercise. |
+| `restore_test/sample_data/orders.csv` | Synthetic order data used as the source for the exercise. |
+| `restore_test/sample_data/payment_summary.csv` | Synthetic payment summary used as the source for the exercise. |
+| `restore_test/backup/SNAPSHOT_METADATA.txt` | Metadata for the exercise backup, including scenario timing/description. |
+| `restore_test/backup/inventory.csv` | Inventory file in the exercise backup folder. |
+| `restore_test/backup/orders.csv` | Orders file in the exercise backup folder. |
+| `restore_test/backup/payment_summary.csv` | Payment summary in the exercise backup folder. |
+| `restore_test/restored/SNAPSHOT_METADATA.txt` | Metadata for the restored exercise copy. |
+| `restore_test/restored/inventory.csv` | Inventory file restored during the exercise. |
+| `restore_test/restored/orders.csv` | Orders file restored during the exercise. |
+| `restore_test/restored/payment_summary.csv` | Payment summary restored during the exercise. |
+| `restore_test/results/restore_results.csv` | Recorded copy/restore comparisons and tamper-test results. |
+| `restore_test/results/restore_run.log` | Text log of the restore exercise run and its results. |
+| `restore_test/tamper_test/orders_tamper_test.csv` | Separate modified test copy used to verify hash-change detection; not operational data. |
 
 ### `Bonus_Features/Bonus4_Arabic_Awareness_App/` — Bonus 4
 
-| الملف | الوصف |
+| File | Description |
 |---|---|
-| `README.md` | دليل التطبيق وطرق فتحه، اختبار منطقه، ووصف تجربة المستخدم وقيودها. |
-| `index.html` | صفحة التطبيق التفاعلية العربية. يمكن فتحها مباشرة في متصفح حديث. |
-| `style.css` | تنسيقات الواجهة العربية المتجاوبة واتجاه العرض من اليمين إلى اليسار. |
-| `script.js` | محتوى سيناريوهات التوعية، منطق التفاعل والتقييم والتغذية الراجعة. |
-| `preview.js` | دعم حالات معاينة ثابتة اختيارية تُستخدم لالتقاط صور توضيحية. |
-| `test_app.js` | فحص آلي لمنطق السيناريوهات ومفتاح الإجابات وحساب النتيجة وشرائح التقييم. |
-| `test_results.txt` | نتيجة فحص منطق التطبيق المحفوظة وقت إعداد الحزمة. |
-| `Evidence/EVIDENCE_CHECKLIST.md` | قائمة توثيق لقطات/أدلة واجهة التطبيق. |
-| `Evidence/awareness_welcome.png` | لقطة معاينة لشاشة الترحيب. |
-| `Evidence/awareness_question.png` | لقطة معاينة لشاشة سؤال توعوي. |
-| `Evidence/awareness_feedback.png` | لقطة معاينة للتغذية الراجعة بعد الإجابة. |
-| `Evidence/awareness_results.png` | لقطة معاينة لشاشة النتائج؛ توضيحية وليست سجل تدريب لموظف فعلي. |
+| `README.md` | App instructions, logic-test command, user journey, and limitations. |
+| `index.html` | Interactive Arabic-language awareness mini-app page. Open it in a modern browser. |
+| `style.css` | Responsive interface styles, including right-to-left Arabic layout. |
+| `script.js` | Awareness scenarios, interaction logic, scoring, and feedback. |
+| `preview.js` | Optional static preview states used for representative screenshots. |
+| `test_app.js` | Automated checks for scenarios, answer keys, score calculation, and score bands. |
+| `test_results.txt` | App logic-check output saved when the package was prepared. |
+| `Evidence/EVIDENCE_CHECKLIST.md` | Checklist describing the app interface evidence images. |
+| `Evidence/awareness_welcome.png` | Preview image of the welcome screen. |
+| `Evidence/awareness_question.png` | Preview image of an awareness question. |
+| `Evidence/awareness_feedback.png` | Preview image of answer feedback. |
+| `Evidence/awareness_results.png` | Preview image of the results screen; illustrative, not an actual employee training record. |
 
-## التشغيل والاختبار
+## Run the tests
 
-### محرك التحكم في الوصول — Python
+### Access-control engine — Python
 
-يتطلب Python 3.8 أو أحدث، ويستخدم المكتبات القياسية دون حزم خارجية. من جذر المستودع:
+Requires Python 3.8 or later and uses only the standard library. From the repository root:
 
 ```powershell
 cd "Bonus_Features\Bonus1_Access_Control_Engine\nilecart_access_engine"
 python run_tests.py
 ```
 
-أو لتشغيل مجموعة `unittest` فقط:
+To run only the `unittest` suite:
 
 ```powershell
 python -m unittest discover -s tests -t . -v
 ```
 
-يكتب التشغيل نتائج الاختبار إلى `results/test_results.txt` وقرارات تجريبية إلى `logs/audit_log.jsonl`.
+The run writes test output to `results/test_results.txt` and example decisions to `logs/audit_log.jsonl`.
 
-### تمرين الاستعادة — Node.js
+### Restore exercise — Node.js
 
-يتطلب Node.js. من جذر المستودع:
+Requires Node.js. From the repository root:
 
 ```powershell
 cd "Bonus_Features\Bonus3_BCP_DR\restore_test"
 node run_restore_test.js
 ```
 
-يعيد السكربت إنشاء مجلدات `backup/` و`restored/` و`tamper_test/` و`results/` ضمن مجلد التمرين؛ ولا يعدّل ملفات `sample_data/` المصدرية. يعمل اختبار التلاعب على نسخة اختبار منفصلة.
+The script recreates `backup/`, `restored/`, `tamper_test/`, and `results/` under the exercise folder; it does not modify the source files in `sample_data/`. The tamper test operates on a separate disposable test copy.
 
-### تطبيق التوعية — متصفح وNode.js
+### Awareness mini-app — browser and Node.js
 
-افتح `Bonus_Features/Bonus4_Arabic_Awareness_App/index.html` في متصفح حديث لتجربة التطبيق. لا يحتاج التطبيق إلى خادم أو اتصال إنترنت. ولتشغيل فحص المنطق، من مجلد التطبيق:
+Open `Bonus_Features/Bonus4_Arabic_Awareness_App/index.html` in a modern browser to use the app. It does not require a server or internet connection. To run the logic check, change to the app folder and run:
 
 ```powershell
 node test_app.js
 ```
 
-## حدود الأدلة والمتابعات المفتوحة
+## Evidence limits and open follow-ups
 
-- **اعتماد RTO/RPO:** الأهداف الواردة مقترحة للحالة الدراسية، ولا تُعرض كأهداف اعتمدتها إدارة فعلية.
-- **النسخ الاحتياطي والتعافي:** اختبار Member 4 محلي وعلى ملفات CSV اصطناعية. تطابق البصمات أو نتيجة التمرين لا يثبت وجود نسخ إنتاجية أو نسخ offline/immutable، ولا يثبت نجاح التعافي من بيئة إنتاجية.
-- **التحقق من التطبيق:** فحص منطق التطبيق ولقطات المعاينة لا يغنيان عن تجربة التطبيق على متصفح المقرر وعلى هاتف فعلي؛ يظل هذا التحقق مطلوبًا.
-- **نتائج الاختبار المحفوظة:** ملفات النتائج والسجلات أمثلة/مخرجات اختبار المشروع عند إعداد التسليم؛ لا تُفسَّر على أنها تدقيق مستقل أو تشغيل في بيئة مؤسسة.
-- **طبيعة المشروع:** لا تمثل الحزمة شهادة امتثال، أو رأيًا قانونيًا، أو اعتمادًا إداريًا، أو تقييمًا أمنيًا إنتاجيًا.
+- **RTO/RPO approval:** Objectives are proposed for the case study and are not presented as approved by real management.
+- **Backup and recovery:** Member 4’s restore exercise was local and used synthetic CSV files. Matching hashes or a successful exercise do not establish production backups, offline/immutable copies, or successful recovery of a production environment.
+- **App verification:** Logic checks and preview screenshots do not replace testing the app in the course browser and on a physical phone; that validation remains open.
+- **Saved test outputs:** Result/log files are project examples or test outputs from package preparation. They are not independent audits or evidence of operation in an organization.
+- **Project status:** This package is not a compliance certification, legal opinion, management approval, or production security assessment.
 
-تُحفظ هذه المسائل في `Open_Follow_Up_Register.md` وفي التقرير النهائي، ولا يدّعي المشروع أنها أُغلقت.
+These items remain documented in `Open_Follow_Up_Register.md` and the final report; the project does not claim they have been closed. The awareness mini-app intentionally remains Arabic as the Arabic-language Bonus 4 deliverable.
