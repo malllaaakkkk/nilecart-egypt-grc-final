@@ -1,0 +1,131 @@
+{
+  "_comment": "PAP: Policy Administration Point data. Source: P2 Access Control Policy (AC1-AC11). Anything not listed is denied (AC3).",
+  "version": "0.2-draft",
+  "roles": [
+    "Customer support",
+    "Warehouse staff",
+    "Finance officer",
+    "IT administrator"
+  ],
+  "resources": {
+    "A1": "Order file and exports",
+    "A2": "Customer personal data",
+    "A3": "Inventory database",
+    "A4": "Payment reports and refunds",
+    "A8": "Admin console and settings"
+  },
+  "actions": [
+    "read",
+    "update",
+    "export",
+    "request",
+    "approve"
+  ],
+  "matrix": {
+    "Customer support": {
+      "A1": {
+        "allow": [
+          "read"
+        ],
+        "constraint": "assigned_only",
+        "ref": "AC11"
+      },
+      "A2": {
+        "allow": [
+          "read"
+        ],
+        "ref": "AC6"
+      },
+      "A4": {
+        "allow": [
+          "request"
+        ],
+        "ref": "P2 5.5.3 (refund requests)"
+      }
+    },
+    "Warehouse staff": {
+      "A1": {
+        "allow": [
+          "read"
+        ],
+        "constraint": "pick_list",
+        "ref": "AC11"
+      },
+      "A2": {
+        "allow": [
+          "read"
+        ],
+        "constraint": "delivery_fields_only",
+        "ref": "AC6"
+      },
+      "A3": {
+        "allow": [
+          "read",
+          "update"
+        ],
+        "ref": "AC11"
+      }
+    },
+    "Finance officer": {
+      "A4": {
+        "allow": [
+          "read",
+          "update",
+          "export",
+          "approve"
+        ],
+        "ref": "AC4"
+      }
+    },
+    "IT administrator": {
+      "A8": {
+        "allow": [
+          "read",
+          "update"
+        ],
+        "ref": "AC5"
+      }
+    }
+  },
+  "matrix_reasons": {
+    "Customer support": {
+      "A1": "Allow read (assigned orders only): answers customers (AC11).",
+      "A2": "Allow read: needs contact details to serve customers (AC6).",
+      "A3": "Deny: not part of the job (AC3).",
+      "A4": "Only 'request' is allowed here: asks Finance to refund a customer; cannot read reports or approve refunds (P2 5.5.3, assumption A-3).",
+      "A8": "Deny: admin console is for the IT administrator only (AC5)."
+    },
+    "Warehouse staff": {
+      "A1": "Allow read (pick list): needs it to pick and pack (AC11).",
+      "A2": "Allow read (delivery fields only): least privilege (AC6).",
+      "A3": "Allow read+update: the only role that may change stock (AC11).",
+      "A4": "Deny: payment reports and refunds are for Finance only (AC4).",
+      "A8": "Deny: admin console is for the IT administrator only (AC5)."
+    },
+    "Finance officer": {
+      "A1": "Deny: not needed for reconciliation work (AC3).",
+      "A2": "Deny: not needed for the job (AC3).",
+      "A3": "Deny: not part of the job (AC3).",
+      "A4": "Allow read and approve refunds; update and export only with second approval (AC4, L2).",
+      "A8": "Deny: admin console is for the IT administrator only (AC5)."
+    },
+    "IT administrator": {
+      "A1": "Deny: least privilege (AC2, AS18).",
+      "A2": "Deny: least privilege (AC2).",
+      "A3": "Deny: only Warehouse staff may change stock (AC11).",
+      "A4": "Deny: no regular access to payment reports or refunds (AC4, AS18).",
+      "A8": "Allow read+update only after MFA (AC5, AC7, L1)."
+    }
+  },
+  "logic_rules": {
+    "L3": "A disabled account is denied everything, whatever its role (AC8).",
+    "L1": "The admin console (A8) cannot be used until MFA is completed (AC7, AC5).",
+    "L2": "update or export of payment reports (A4) needs approval from a different person who has can_approve_payment and an active account (AC4)."
+  },
+  "delivery_fields": [
+    "order_id",
+    "customer_name",
+    "delivery_address",
+    "phone"
+  ]
+}

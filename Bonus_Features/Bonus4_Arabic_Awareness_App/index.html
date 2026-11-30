@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#304c59">
+  <meta name="description" content="تدريب توعوي تفاعلي افتراضي لموظفي NileCart حول التصيد وحماية الحسابات والبيانات.">
+  <title>تدريب الوعي الأمني | NileCart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="brand-row">
+      <div class="brand-mark" aria-hidden="true">N</div>
+      <div>
+        <p class="eyebrow">NileCart Egypt · تدريب افتراضي</p>
+        <h1>وعي أمني في مواقف حقيقية</h1>
+      </div>
+    </header>
+
+    <section id="welcome-screen" class="panel welcome-panel" aria-labelledby="welcome-title">
+      <div class="accent-line"></div>
+      <p class="eyebrow">تدريب قصير وتفاعلي</p>
+      <h2 id="welcome-title">اختار التصرف الآمن</h2>
+      <p class="lead">هتواجه مواقف ممكن تحصل في شغل التجارة الإلكترونية. اختار أفضل تصرف، وشوف تفسير الإجابة فورًا.</p>
+      <ul class="welcome-points">
+        <li>٦ مواقف عن التصيد، الحسابات، البيانات، والنسخ الاحتياطي.</li>
+        <li>تغذية راجعة بعد كل إجابة ونتيجة في النهاية.</li>
+        <li>الأمثلة خيالية للتدريب فقط؛ التطبيق لا يجمع اسمك أو أي بيانات شخصية.</li>
+      </ul>
+      <button id="start-button" class="button button-primary" type="button">ابدأ التدريب</button>
+    </section>
+
+    <section id="question-screen" class="panel question-panel" aria-labelledby="scenario-title" hidden>
+      <div class="question-meta">
+        <span id="question-counter" class="pill">السؤال ١ من ٦</span>
+        <span class="small-label">اختار إجابة واحدة</span>
+      </div>
+      <div class="progress-track" role="progressbar" aria-label="تقدم التدريب" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0">
+        <div id="progress-bar" class="progress-bar"></div>
+      </div>
+      <p id="scenario-topic" class="eyebrow"></p>
+      <h2 id="scenario-title"></h2>
+      <p id="scenario-prompt" class="scenario-prompt"></p>
+      <div id="answer-options" class="answer-list" role="group" aria-label="اختيارات الإجابة"></div>
+      <p class="privacy-note">ملاحظة: إجابتك ودرجتك تفضل على جهازك أثناء الجلسة ولا يتم إرسالها لأي مكان.</p>
+    </section>
+
+    <section id="feedback-screen" class="panel feedback-panel" aria-labelledby="feedback-title" hidden aria-live="polite">
+      <div id="feedback-icon" class="feedback-icon" aria-hidden="true">✓</div>
+      <p id="feedback-status" class="eyebrow"></p>
+      <h2 id="feedback-title">تفسير الإجابة</h2>
+      <p id="feedback-explanation" class="lead"></p>
+      <p id="feedback-control" class="control-link"></p>
+      <button id="next-button" class="button button-primary" type="button">السؤال التالي</button>
+    </section>
+
+    <section id="results-screen" class="panel results-panel" aria-labelledby="results-title" hidden>
+      <div class="accent-line"></div>
+      <p class="eyebrow">انتهى التدريب</p>
+      <h2 id="results-title">نتيجتك</h2>
+      <div class="score-wrap">
+        <span id="score-value" class="score-value">٠/٦</span>
+        <span id="score-percent" class="score-percent">٠٪</span>
+      </div>
+      <p id="score-message" class="lead"></p>
+      <h3>مراجعة سريعة</h3>
+      <ol id="review-list" class="review-list"></ol>
+      <p class="privacy-note">النتيجة تعليمية لهذه المحاولة فقط، وليست قياسًا علميًا شاملًا لوعي الموظفين.</p>
+      <button id="retry-button" class="button button-primary" type="button">ابدأ من جديد</button>
+    </section>
+
+    <footer class="app-footer">
+      <span>مشروع أكاديمي — كل الأسماء والسيناريوهات افتراضية</span>
+      <span>نسخة تعمل محليًا · لا تسجيل ولا تتبع</span>
+    </footer>
+    <script src="preview.js"></script>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

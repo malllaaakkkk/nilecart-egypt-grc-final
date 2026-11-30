@@ -1,0 +1,50 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="2dndIpWUVqJyWMaMkAHu">
+    <mxGraphModel dx="2018" dy="910" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="user" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Staff Member&lt;/b&gt;&lt;br&gt;Requesting Action on A1-A8&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="40" x="-402" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="pep" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#000000;arcSize=10;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;PEP - Intercepts Request&lt;/b&gt;&lt;br&gt;(Python Program Entry Point)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="170" x="-50" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="user" style="endArrow=classic;html=1;strokeColor=#666666;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="pep" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;1. Access Request&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pdp" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontColor=#000000;arcSize=10;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;PDP - Makes Decision&lt;/b&gt;&lt;br&gt;(Applies LR1, LR2, LR3)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="170" x="440" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="pep" style="endArrow=classic;html=1;strokeColor=#6c8ebf;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="pdp" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;2. Evaluate Request (User+Asset Attributes)&lt;/font&gt;">
+          <mxGeometry relative="1" x="0.0039" y="12" as="geometry">
+            <mxPoint y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="pdp" style="endArrow=classic;html=1;strokeColor=#9673a6;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="pep" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;4. Allow/Deny + Reason&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pap" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontColor=#000000;arcSize=10;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;PAP (Policy)&lt;/b&gt;&lt;br&gt;Matrix &amp;amp; Rules (`policies.json`)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="590" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="pip" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontColor=#000000;arcSize=10;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;PIP (Facts)&lt;/b&gt;&lt;br&gt;User Attributes (`users.json`)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="390" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="pdp" style="endArrow=classic;html=1;strokeColor=#9673a6;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="pap" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;3a. Get Policy&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="pdp" style="endArrow=classic;html=1;strokeColor=#9673a6;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="pip" value="3b. Get Attributes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="pep" style="endArrow=classic;html=1;strokeColor=#666666;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="9ne6zJaSUvcrRrmLuxC--8" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;5. Log Decision&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="35" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9ne6zJaSUvcrRrmLuxC--8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=default;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b style=&quot;&quot;&gt;Audit Log&lt;/b&gt;&lt;br style=&quot;&quot;&gt;&lt;span style=&quot;&quot;&gt;Records decision (AC10)&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="-25" y="400" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

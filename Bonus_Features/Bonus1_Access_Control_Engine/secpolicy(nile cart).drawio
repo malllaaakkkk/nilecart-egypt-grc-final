@@ -1,0 +1,58 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="oOoMMVnbGDvp2z8CV93o">
+    <mxGraphModel dx="1073" dy="652" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=16;fontStyle=1;fontColor=#000000;" value="NileCart authorization model (PAP / PIP / PDP / PEP)" vertex="1">
+          <mxGeometry height="30" width="560" x="140" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="audit" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;fontColor=#0C3C54;arcSize=12;" value="&lt;b&gt;Audit log&lt;/b&gt;&lt;br&gt;One record per decision (AC10)" vertex="1">
+          <mxGeometry height="60" width="170" x="340" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="request" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;fontColor=#0C3C54;arcSize=12;" value="&lt;b&gt;Staff request&lt;/b&gt;&lt;br&gt;user, action, resource" vertex="1">
+          <mxGeometry height="60" width="150" x="60" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="pep" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEEDFE;strokeColor=#534AB7;fontColor=#3C3489;arcSize=12;" value="&lt;b&gt;PEP&lt;/b&gt;&lt;br&gt;Policy Enforcement Point&lt;br&gt;Enforces the decision" vertex="1">
+          <mxGeometry height="60" width="170" x="340" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="resource" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;fontColor=#0C3C54;arcSize=12;" value="&lt;b&gt;NileCart resource&lt;/b&gt;&lt;br&gt;A1, A2, A3, A4, A8" vertex="1">
+          <mxGeometry height="60" width="150" x="640" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="pap" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1F5EE;strokeColor=#0F6E56;fontColor=#085041;arcSize=12;" value="&lt;b&gt;PAP&lt;/b&gt;&lt;br&gt;Policy Administration Point&lt;br&gt;Matrix and rules L1-L3" vertex="1">
+          <mxGeometry height="60" width="175" x="60" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="pdp" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEEDFE;strokeColor=#534AB7;fontColor=#3C3489;arcSize=12;" value="&lt;b&gt;PDP&lt;/b&gt;&lt;br&gt;Policy Decision Point&lt;br&gt;Decides Allow or Deny" vertex="1">
+          <mxGeometry height="60" width="170" x="340" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="pip" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1F5EE;strokeColor=#0F6E56;fontColor=#085041;arcSize=12;" value="&lt;b&gt;PIP&lt;/b&gt;&lt;br&gt;Policy Information Point&lt;br&gt;Role, status, approval right" vertex="1">
+          <mxGeometry height="60" width="180" x="615" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="request" style="endArrow=classic;html=1;strokeColor=#5F5E5A;fontColor=#333333;labelBackgroundColor=#ffffff;" target="pep" value="1. request">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="pep" style="endArrow=classic;html=1;dashed=1;strokeColor=#5F5E5A;fontColor=#333333;labelBackgroundColor=#ffffff;" target="resource" value="6. only if Allow">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="pep" style="endArrow=classic;html=1;strokeColor=#5F5E5A;fontColor=#333333;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="audit" value="5. log">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="pep" style="endArrow=classic;html=1;strokeColor=#534AB7;fontColor=#3C3489;labelBackgroundColor=#ffffff;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="pdp" value="2. ask">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="pdp" style="endArrow=classic;html=1;strokeColor=#534AB7;fontColor=#3C3489;labelBackgroundColor=#ffffff;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" target="pep" value="4. Allow / Deny + reason">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="pap" style="endArrow=classic;html=1;strokeColor=#0F6E56;fontColor=#085041;labelBackgroundColor=#ffffff;" target="pdp" value="3a. reads policy">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="pip" style="endArrow=classic;html=1;strokeColor=#0F6E56;fontColor=#085041;labelBackgroundColor=#ffffff;" target="pdp" value="3b. reads user facts">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=11;fontColor=#5F5E5A;" value="Purple = decide and enforce. Green = policy and facts. Blue = request, resource, log. Prototype: all four parts run in one Python program." vertex="1">
+          <mxGeometry height="30" width="730" x="60" y="410" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

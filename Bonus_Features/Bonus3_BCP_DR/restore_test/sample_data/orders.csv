@@ -1,0 +1,3 @@
+order_ref,item_code,quantity,status
+ORD-DEMO-001,ITEM-DEMO-A,2,ready_for_pick
+ORD-DEMO-002,ITEM-DEMO-B,1,pending

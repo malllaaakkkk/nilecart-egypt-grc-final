@@ -1,0 +1,11 @@
+{
+  "_comment": "PIP data: fictional sample users only (AS1). The Finance Manager is a user with the Finance officer role plus can_approve_payment (assumption).",
+  "users": {
+    "u01": {"name": "Sara (sample)", "role": "Customer support", "status": "active", "can_approve_payment": false},
+    "u02": {"name": "Omar (sample, leaver)", "role": "Customer support", "status": "disabled", "can_approve_payment": false},
+    "u03": {"name": "Mona (sample)", "role": "Warehouse staff", "status": "active", "can_approve_payment": false},
+    "u04": {"name": "Karim (sample)", "role": "Finance officer", "status": "active", "can_approve_payment": false},
+    "u05": {"name": "Hala (sample, Finance Manager)", "role": "Finance officer", "status": "active", "can_approve_payment": true},
+    "u06": {"name": "Tarek (sample)", "role": "IT administrator", "status": "active", "can_approve_payment": false}
+  }
+}

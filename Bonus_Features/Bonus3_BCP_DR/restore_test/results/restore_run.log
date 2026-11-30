@@ -1,0 +1,10 @@
+NileCart sample backup/restore exercise — synthetic data only
+Run started UTC: 2026-11-30T13:37:47.492Z
+Synthetic snapshot UTC: 2026-11-30T13:07:47.492Z
+Scenario data age: 30 minutes (scenario metadata; not production evidence)
+Measured restore/check elapsed: 0.016 seconds
+RTO result: WITHIN_TARGET (4h illustrative)
+RPO result: WITHIN_TARGET (1h scenario)
+Per-file integrity: inventory.csv=MATCH; orders.csv=MATCH; payment_summary.csv=MATCH
+Tamper detection: DETECTED
+Scope: local file-copy exercise; no production systems, customer data, or live services.

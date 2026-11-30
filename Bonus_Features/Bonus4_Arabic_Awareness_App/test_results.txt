@@ -1,0 +1,8 @@
+Awareness Mini-App tests
+
+Automated command: node test_app.js
+Result: PASS
+Details: 6 scenarios validated; answer keys are in range; every scenario has feedback and a project-risk/control link; full, zero, and partial scores and score-band messages were checked.
+Syntax checks: node --check script.js; node --check preview.js; node --check test_app.js — all completed without syntax errors.
+Visual checks: Edge-rendered previews captured for welcome, question, correct-answer feedback, and illustrative results states. The results preview is not an employee record.
+Scope: These checks verify application logic and appearance only; they do not prove employee awareness or completion of production training.

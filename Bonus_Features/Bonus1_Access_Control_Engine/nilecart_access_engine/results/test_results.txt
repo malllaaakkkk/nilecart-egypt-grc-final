@@ -1,0 +1,74 @@
+NileCart access engine test run - 2026-11-30T05:16:14
+Part 1: documented tests T1-T8 (actual results from the engine)
+ID  Rule                      Risk     Expected Actual  Status Reason
+T1  L2                        R7       Allow    Allow   PASS   Matrix allows Finance officer export on A4; L2 second approval by u05 accepted (AC4).
+T2  L2                        R7       Deny     Deny    PASS   L2: a second approval is required for this action (AC4).
+T3  L1                        R8       Allow    Allow   PASS   Matrix allows IT administrator update on A8 (AC5).
+T4  L1                        R2, R8   Deny     Deny    PASS   L1: MFA has not been completed for the admin console (AC7).
+T5  L3                        R3       Deny     Deny    PASS   L3: account is disabled; all access is denied (AC8).
+T6  AC11 (matrix constraint)  R3       Deny     Deny    PASS   Constraint: order is not assigned to this user (AC11).
+T7  RBAC matrix               R3, R7   Deny     Deny    PASS   Deny: payment reports and refunds are for Finance only (AC4). Action 'read' not allowed.
+T8  RBAC matrix               R2, R7   Deny     Deny    PASS   Only 'request' is allowed here: asks Finance to refund a customer; cannot read reports or approve refunds (P2 5.5.3, assumption A-3). Action 'approve' not allowed.
+T1-T8: 8 passed, 0 failed. Audit log: logs/audit_log.jsonl
+
+Part 2: full automated suite (matrix match, rule deny tests, constraints, audit log)
+test_every_decision_is_logged (tests.test_access.TestAuditLog.test_every_decision_is_logged)
+ ... 
+ok
+
+test_support_requests_but_cannot_approve_refund (tests.test_access.TestConstraintsAndDefaults.test_support_requests_but_cannot_approve_refund)
+ ... 
+ok
+
+test_unknown_resource_and_action_denied (tests.test_access.TestConstraintsAndDefaults.test_unknown_resource_and_action_denied)
+ ... 
+ok
+
+test_unknown_user_denied (tests.test_access.TestConstraintsAndDefaults.test_unknown_user_denied)
+ ... 
+ok
+
+test_warehouse_not_on_pick_list_denied (tests.test_access.TestConstraintsAndDefaults.test_warehouse_not_on_pick_list_denied)
+ ... 
+ok
+
+test_warehouse_other_fields_denied (tests.test_access.TestConstraintsAndDefaults.test_warehouse_other_fields_denied)
+ ... 
+ok
+
+test_T1_T8 (tests.test_access.TestDocumentedTests.test_T1_T8)
+ ... 
+ok
+
+test_full_matrix (tests.test_access.TestMatrixMatchesReport.test_full_matrix)
+ ... 
+ok
+
+test_L1_no_mfa (tests.test_access.TestRulesDeliberateDeny.test_L1_no_mfa)
+ ... 
+ok
+
+test_L2_approver_without_permission (tests.test_access.TestRulesDeliberateDeny.test_L2_approver_without_permission)
+ ... 
+ok
+
+test_L2_read_needs_no_approval (tests.test_access.TestRulesDeliberateDeny.test_L2_read_needs_no_approval)
+ ... 
+ok
+
+test_L2_self_approval (tests.test_access.TestRulesDeliberateDeny.test_L2_self_approval)
+ ... 
+ok
+
+test_L3_disabled_account (tests.test_access.TestRulesDeliberateDeny.test_L3_disabled_account)
+ ... 
+ok
+
+
+----------------------------------------------------------------------
+
+Ran 13 tests in 0.063s
+
+
+OK
+

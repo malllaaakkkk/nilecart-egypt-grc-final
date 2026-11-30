@@ -1,0 +1,3 @@
+gateway_reference,order_ref,amount_egp,status
+PAY-DEMO-001,ORD-DEMO-001,1200.00,settled
+PAY-DEMO-002,ORD-DEMO-002,450.00,pending_reconciliation
